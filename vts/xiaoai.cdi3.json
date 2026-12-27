@@ -1,0 +1,1743 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "ParamGroupFace",
+      "Name": "角度 X"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "ParamGroupFace",
+      "Name": "角度 Y"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "ParamGroupFace",
+      "Name": "角度 Z"
+    },
+    {
+      "Id": "ParamCheek",
+      "GroupId": "ParamGroupFace",
+      "Name": "脸红"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼开合"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼开合"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "ParamGroupEyes",
+      "Name": "眼球 X"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "ParamGroupEyes",
+      "Name": "眼球 Y"
+    },
+    {
+      "Id": "ParamEyeBallForm",
+      "GroupId": "ParamGroupEyes",
+      "Name": "果冻眼"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼微笑"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼微笑"
+    },
+    {
+      "Id": "ParamEyeLForm",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼形"
+    },
+    {
+      "Id": "ParamEyeRForm",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼形"
+    },
+    {
+      "Id": "ParamEyeLSquint",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼眯眼"
+    },
+    {
+      "Id": "ParamEyeRSquint",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼眯眼"
+    },
+    {
+      "Id": "ParamEyeBallLX",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼视线 X"
+    },
+    {
+      "Id": "ParamEyeBallLY",
+      "GroupId": "ParamGroupEyes",
+      "Name": "左眼视线 Y"
+    },
+    {
+      "Id": "ParamEyeBallRX",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼视线 X"
+    },
+    {
+      "Id": "ParamEyeBallRY",
+      "GroupId": "ParamGroupEyes",
+      "Name": "右眼视线 Y"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉 Y"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉 Y"
+    },
+    {
+      "Id": "ParamBrowLX",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉 左右"
+    },
+    {
+      "Id": "ParamBrowRX",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉 左右"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉 角度"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉 角度"
+    },
+    {
+      "Id": "ParamBrowLForm",
+      "GroupId": "ParamGroupBrows",
+      "Name": "左眉 变形"
+    },
+    {
+      "Id": "ParamBrowRForm",
+      "GroupId": "ParamGroupBrows",
+      "Name": "右眉 变形"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘴型"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘴巴开合"
+    },
+    {
+      "Id": "ParamA",
+      "GroupId": "ParamGroupMouth",
+      "Name": "口型 A"
+    },
+    {
+      "Id": "ParamI",
+      "GroupId": "ParamGroupMouth",
+      "Name": "口型 I"
+    },
+    {
+      "Id": "ParamU",
+      "GroupId": "ParamGroupMouth",
+      "Name": "口型 U"
+    },
+    {
+      "Id": "ParamE",
+      "GroupId": "ParamGroupMouth",
+      "Name": "口型 E"
+    },
+    {
+      "Id": "ParamO",
+      "GroupId": "ParamGroupMouth",
+      "Name": "口型 O"
+    },
+    {
+      "Id": "ParamMouthX",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘴 左右"
+    },
+    {
+      "Id": "ParamMouthPuckerWiden",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘟嘴 / 咧嘴"
+    },
+    {
+      "Id": "ParamMouthShrug",
+      "GroupId": "ParamGroupMouth",
+      "Name": "耸嘴"
+    },
+    {
+      "Id": "ParamMouthPressLipOpen",
+      "GroupId": "ParamGroupMouth",
+      "Name": "抿嘴 / 唇分开"
+    },
+    {
+      "Id": "ParamMouthFunnel",
+      "GroupId": "ParamGroupMouth",
+      "Name": "嘴 漏斗口"
+    },
+    {
+      "Id": "ParamMouthCornerL",
+      "GroupId": "ParamGroupMouth",
+      "Name": "左侧口角"
+    },
+    {
+      "Id": "ParamMouthCornerR",
+      "GroupId": "ParamGroupMouth",
+      "Name": "右侧口角"
+    },
+    {
+      "Id": "ParamMouthPuckerWidenL",
+      "GroupId": "ParamGroupMouth",
+      "Name": "左侧鼓抿 / 拉宽"
+    },
+    {
+      "Id": "ParamMouthPuckerWidenR",
+      "GroupId": "ParamGroupMouth",
+      "Name": "右侧鼓抿 / 拉宽"
+    },
+    {
+      "Id": "ParamCheekPuff",
+      "GroupId": "ParamGroupMouth",
+      "Name": "鼓腮"
+    },
+    {
+      "Id": "ParamJawOpen",
+      "GroupId": "ParamGroupMouth",
+      "Name": "下颌张开"
+    },
+    {
+      "Id": "ParamTongueOut",
+      "GroupId": "ParamGroupMouth",
+      "Name": "吐舌"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体角度 X"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体角度 Y"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体角度 Z"
+    },
+    {
+      "Id": "ParamBodyLean",
+      "GroupId": "ParamGroupBody",
+      "Name": "身体前后倾"
+    },
+    {
+      "Id": "ParamProportion",
+      "GroupId": "ParamGroupBody",
+      "Name": "大小变（头身比）"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "ParamGroupBody",
+      "Name": "呼吸"
+    },
+    {
+      "Id": "ParamFront_05d4f0_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发11 第1段"
+    },
+    {
+      "Id": "ParamFront_05d4f0_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发11 第2段"
+    },
+    {
+      "Id": "ParamFront_05d4f0_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发11 弹跳"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_L1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 左 第1段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_L2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 左 第2段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_C1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 中 第1段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_C2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 中 第2段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_R1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 右 第1段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_R2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 右 第2段"
+    },
+    {
+      "Id": "ParamFront_e3fe9b_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发5 弹跳"
+    },
+    {
+      "Id": "ParamFront_6d2703_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发7 第1段"
+    },
+    {
+      "Id": "ParamFront_6d2703_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发7 第2段"
+    },
+    {
+      "Id": "ParamFront_6d2703_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发7 弹跳"
+    },
+    {
+      "Id": "ParamFront_c5aeb9_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发17 第1段"
+    },
+    {
+      "Id": "ParamFront_c5aeb9_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发17 第2段"
+    },
+    {
+      "Id": "ParamFront_c5aeb9_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发17 弹跳"
+    },
+    {
+      "Id": "ParamFront_7b6fd1_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发16 第1段"
+    },
+    {
+      "Id": "ParamFront_7b6fd1_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发16 第2段"
+    },
+    {
+      "Id": "ParamFront_7b6fd1_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发16 弹跳"
+    },
+    {
+      "Id": "ParamFront_b982e0_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发15 第1段"
+    },
+    {
+      "Id": "ParamFront_b982e0_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发15 第2段"
+    },
+    {
+      "Id": "ParamFront_b982e0_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发15 弹跳"
+    },
+    {
+      "Id": "ParamFront_77fd33_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发14 第1段"
+    },
+    {
+      "Id": "ParamFront_77fd33_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发14 第2段"
+    },
+    {
+      "Id": "ParamFront_77fd33_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发14 弹跳"
+    },
+    {
+      "Id": "ParamFront_4c073c_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发13 第1段"
+    },
+    {
+      "Id": "ParamFront_4c073c_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发13 第2段"
+    },
+    {
+      "Id": "ParamFront_4c073c_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发13 弹跳"
+    },
+    {
+      "Id": "ParamFront_6b366c_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发12 第1段"
+    },
+    {
+      "Id": "ParamFront_6b366c_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发12 第2段"
+    },
+    {
+      "Id": "ParamFront_6b366c_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发12 弹跳"
+    },
+    {
+      "Id": "ParamSide_299a5e_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发10 第1段"
+    },
+    {
+      "Id": "ParamSide_299a5e_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发10 第2段"
+    },
+    {
+      "Id": "ParamSide_299a5e_3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发10 第3段"
+    },
+    {
+      "Id": "ParamSide_299a5e_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发10 弹跳"
+    },
+    {
+      "Id": "ParamFront_28abc9_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发9 第1段"
+    },
+    {
+      "Id": "ParamFront_28abc9_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发9 第2段"
+    },
+    {
+      "Id": "ParamFront_28abc9_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发9 弹跳"
+    },
+    {
+      "Id": "ParamFront_92e2c3_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发8 第1段"
+    },
+    {
+      "Id": "ParamFront_92e2c3_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发8 第2段"
+    },
+    {
+      "Id": "ParamFront_92e2c3_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "前发8 弹跳"
+    },
+    {
+      "Id": "ParamSide_f4ba08_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发6 第1段"
+    },
+    {
+      "Id": "ParamSide_f4ba08_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发6 第2段"
+    },
+    {
+      "Id": "ParamSide_f4ba08_3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发6 第3段"
+    },
+    {
+      "Id": "ParamSide_f4ba08_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "侧发6 弹跳"
+    },
+    {
+      "Id": "ParamBack_68c970_L1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 左 第1段"
+    },
+    {
+      "Id": "ParamBack_68c970_L2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 左 第2段"
+    },
+    {
+      "Id": "ParamBack_68c970_L3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 左 第3段"
+    },
+    {
+      "Id": "ParamBack_68c970_C1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 中 第1段"
+    },
+    {
+      "Id": "ParamBack_68c970_C2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 中 第2段"
+    },
+    {
+      "Id": "ParamBack_68c970_C3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 中 第3段"
+    },
+    {
+      "Id": "ParamBack_68c970_R1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 右 第1段"
+    },
+    {
+      "Id": "ParamBack_68c970_R2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 右 第2段"
+    },
+    {
+      "Id": "ParamBack_68c970_R3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 右 第3段"
+    },
+    {
+      "Id": "ParamBack_68c970_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发4 弹跳"
+    },
+    {
+      "Id": "ParamBack_d23f73_L1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 左 第1段"
+    },
+    {
+      "Id": "ParamBack_d23f73_L2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 左 第2段"
+    },
+    {
+      "Id": "ParamBack_d23f73_L3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 左 第3段"
+    },
+    {
+      "Id": "ParamBack_d23f73_C1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 中 第1段"
+    },
+    {
+      "Id": "ParamBack_d23f73_C2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 中 第2段"
+    },
+    {
+      "Id": "ParamBack_d23f73_C3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 中 第3段"
+    },
+    {
+      "Id": "ParamBack_d23f73_R1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 右 第1段"
+    },
+    {
+      "Id": "ParamBack_d23f73_R2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 右 第2段"
+    },
+    {
+      "Id": "ParamBack_d23f73_R3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 右 第3段"
+    },
+    {
+      "Id": "ParamBack_d23f73_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发3 弹跳"
+    },
+    {
+      "Id": "ParamBack_911bbd_L1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 左 第1段"
+    },
+    {
+      "Id": "ParamBack_911bbd_L2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 左 第2段"
+    },
+    {
+      "Id": "ParamBack_911bbd_L3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 左 第3段"
+    },
+    {
+      "Id": "ParamBack_911bbd_C1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 中 第1段"
+    },
+    {
+      "Id": "ParamBack_911bbd_C2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 中 第2段"
+    },
+    {
+      "Id": "ParamBack_911bbd_C3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 中 第3段"
+    },
+    {
+      "Id": "ParamBack_911bbd_R1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 右 第1段"
+    },
+    {
+      "Id": "ParamBack_911bbd_R2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 右 第2段"
+    },
+    {
+      "Id": "ParamBack_911bbd_R3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 右 第3段"
+    },
+    {
+      "Id": "ParamBack_911bbd_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "后发2 弹跳"
+    },
+    {
+      "Id": "ParamTail_27c1e0_1",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "马尾1 第1段"
+    },
+    {
+      "Id": "ParamTail_27c1e0_2",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "马尾1 第2段"
+    },
+    {
+      "Id": "ParamTail_27c1e0_3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "马尾1 第3段"
+    },
+    {
+      "Id": "ParamTail_27c1e0_4",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "马尾1 第4段"
+    },
+    {
+      "Id": "ParamTail_27c1e0_Y",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "马尾1 弹跳"
+    },
+    {
+      "Id": "ParamEyeLBounce",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左眼余震"
+    },
+    {
+      "Id": "ParamEyeRBounce",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右眼余震"
+    },
+    {
+      "Id": "ParamBrowLSpring",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左眉 弹动"
+    },
+    {
+      "Id": "ParamBrowRSpring",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右眉 弹动"
+    },
+    {
+      "Id": "ParamMouthSpring",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "嘴动回弹"
+    },
+    {
+      "Id": "ParamBustY",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "胸部 上下"
+    },
+    {
+      "Id": "ParamBustX",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "胸部 左右"
+    },
+    {
+      "Id": "ParamArmLSwing",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左臂 摆动"
+    },
+    {
+      "Id": "ParamArmRSwing",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右臂 摆动"
+    },
+    {
+      "Id": "m45_simulation_ParamSimpresettop_1_e666ac4ed6",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "上衣（预设） 1"
+    },
+    {
+      "Id": "m45_simulation_ParamSimpresettop_2_f24ef60996",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "上衣（预设） 2"
+    },
+    {
+      "Id": "m45_simulation_ParamSimpresettop_3_cbb1159670",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "上衣（预设） 3"
+    },
+    {
+      "Id": "m45_simulation_ParamSimpresettop_Y_a9434502f3",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "上衣（预设） Y"
+    },
+    {
+      "Id": "m46_simulation_ParamSimsleevel_1_f061b4f607",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左袖 1"
+    },
+    {
+      "Id": "m46_simulation_ParamSimsleevel_2_191b46f2a0",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左袖 2"
+    },
+    {
+      "Id": "m46_simulation_ParamSimsleevel_3_3dbc04875a",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左袖 3"
+    },
+    {
+      "Id": "m46_simulation_ParamSimsleevel_Y_c371c5763e",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "左袖 Y"
+    },
+    {
+      "Id": "m47_simulation_ParamSimsleever_1_e9b8114e68",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右袖 1"
+    },
+    {
+      "Id": "m47_simulation_ParamSimsleever_2_c1b2ab0cce",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右袖 2"
+    },
+    {
+      "Id": "m47_simulation_ParamSimsleever_3_4034ab6183",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右袖 3"
+    },
+    {
+      "Id": "m47_simulation_ParamSimsleever_Y_7c74fbb47e",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "右袖 Y"
+    },
+    {
+      "Id": "m42_simulation_ParamSimpresetskirt_1_885d26b61b",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裙子（预设） 1"
+    },
+    {
+      "Id": "m42_simulation_ParamSimpresetskirt_2_62dd2d9dce",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裙子（预设） 2"
+    },
+    {
+      "Id": "m42_simulation_ParamSimpresetskirt_3_b6cdb2cb07",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裙子（预设） 3"
+    },
+    {
+      "Id": "m42_simulation_ParamSimpresetskirt_Y_0d55020462",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裙子（预设） Y"
+    },
+    {
+      "Id": "m43_simulation_ParamSimpresettrousers_1_f296c6eb2a",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裤子（预设） 1"
+    },
+    {
+      "Id": "m43_simulation_ParamSimpresettrousers_2_dc7d1591b6",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裤子（预设） 2"
+    },
+    {
+      "Id": "m43_simulation_ParamSimpresettrousers_3_82187c02c8",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裤子（预设） 3"
+    },
+    {
+      "Id": "m43_simulation_ParamSimpresettrousers_Y_e681d36006",
+      "GroupId": "ParamGroupPhysics",
+      "Name": "裤子（预设） Y"
+    },
+    {
+      "Id": "ParamCatMouth",
+      "GroupId": "ParamGroupCustom",
+      "Name": "貓嘴"
+    },
+    {
+      "Id": "ParamGloomFace",
+      "GroupId": "ParamGroupCustom",
+      "Name": "黑臉陰影"
+    },
+    {
+      "Id": "ParamShy",
+      "GroupId": "ParamGroupCustom",
+      "Name": "害羞紅暈"
+    },
+    {
+      "Id": "ParamSparkle",
+      "GroupId": "ParamGroupCustom",
+      "Name": "閃亮星星"
+    },
+    {
+      "Id": "ParamTears",
+      "GroupId": "ParamGroupCustom",
+      "Name": "淚珠"
+    },
+    {
+      "Id": "ParamCoatOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "外套 OFF"
+    },
+    {
+      "Id": "ParamTattooOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "刺青 0417 OFF"
+    },
+    {
+      "Id": "ParamBandageOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "繃帶 OFF"
+    },
+    {
+      "Id": "ParamStarEye",
+      "GroupId": "ParamGroupCustom",
+      "Name": "星星眼"
+    },
+    {
+      "Id": "ParamHairpinOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "髮夾 OFF"
+    },
+    {
+      "Id": "ParamHoloIdOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "面板 NO.0417 OFF"
+    },
+    {
+      "Id": "ParamHoloLoadOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "面板 LOADING OFF"
+    },
+    {
+      "Id": "ParamGlassesOff",
+      "GroupId": "ParamGroupCustom",
+      "Name": "眼鏡 OFF"
+    },
+    {
+      "Id": "ParamSkelUpperBody",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "上身傾斜"
+    },
+    {
+      "Id": "ParamArmLA",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "左上臂"
+    },
+    {
+      "Id": "ParamArmLB",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "左前臂"
+    },
+    {
+      "Id": "ParamHandL",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "左手"
+    },
+    {
+      "Id": "ParamArmRA",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "右上臂"
+    },
+    {
+      "Id": "ParamArmRB",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "右前臂"
+    },
+    {
+      "Id": "ParamHandR",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "右手"
+    },
+    {
+      "Id": "ParamSkelLowerBody",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "下身轉動"
+    },
+    {
+      "Id": "ParamLegLA",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "左大腿"
+    },
+    {
+      "Id": "ParamLegLB",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "左小腿"
+    },
+    {
+      "Id": "ParamLegRA",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "右大腿"
+    },
+    {
+      "Id": "ParamLegRB",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "右小腿"
+    },
+    {
+      "Id": "ParamSkelCrouch",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "下蹲"
+    },
+    {
+      "Id": "ParamSkelWeight",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "重心轉移"
+    },
+    {
+      "Id": "ParamSkelKneesIn",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "膝蓋內扣"
+    },
+    {
+      "Id": "ParamSkelHop",
+      "GroupId": "ParamGroupSkeleton",
+      "Name": "彈跳"
+    }
+  ],
+  "ParameterGroups": [
+    {
+      "Id": "ParamGroupFace",
+      "GroupId": "",
+      "Name": "面部"
+    },
+    {
+      "Id": "ParamGroupEyes",
+      "GroupId": "",
+      "Name": "眼睛"
+    },
+    {
+      "Id": "ParamGroupBrows",
+      "GroupId": "",
+      "Name": "眉毛"
+    },
+    {
+      "Id": "ParamGroupMouth",
+      "GroupId": "",
+      "Name": "嘴巴"
+    },
+    {
+      "Id": "ParamGroupBody",
+      "GroupId": "",
+      "Name": "身体"
+    },
+    {
+      "Id": "ParamGroupPhysics",
+      "GroupId": "",
+      "Name": "物理"
+    },
+    {
+      "Id": "ParamGroupCustom",
+      "GroupId": "",
+      "Name": "自定义参数"
+    },
+    {
+      "Id": "ParamGroupSkeleton",
+      "GroupId": "",
+      "Name": "骨骼"
+    }
+  ],
+  "Parts": [
+    {
+      "Id": "source-group:637962657270756e6b",
+      "Name": "cyberpunk"
+    },
+    {
+      "Id": "source-group:637962657270756e6b2f476c6173736573",
+      "Name": "Glasses"
+    },
+    {
+      "Id": "source-group:637962657270756e6b2f4c6f6164696e67",
+      "Name": "Loading"
+    },
+    {
+      "Id": "source-group:637962657270756e6b2f4e6f2e30343137",
+      "Name": "No.0417"
+    },
+    {
+      "Id": "source-group:66726f6e74206f6620636f6174",
+      "Name": "front of coat"
+    },
+    {
+      "Id": "source-group:66726f6e74206f6620636f61742f6d61696e207_f5e6c4d49b",
+      "Name": "main part of coat"
+    },
+    {
+      "Id": "source-group:66726f6e74206f6620636f61742f72696768742_0c1f7920a0",
+      "Name": "right sleeve"
+    },
+    {
+      "Id": "source-group:6579656c6173686573",
+      "Name": "eyelashes"
+    },
+    {
+      "Id": "source-group:6579656c61736865732f72696768742d6579656c617368",
+      "Name": "right-eyelash"
+    },
+    {
+      "Id": "source-group:6579656c61736865732f6c6566742d6579656c617368",
+      "Name": "left-eyelash"
+    },
+    {
+      "Id": "source-group:66726f6e742d68616972",
+      "Name": "front-hair"
+    },
+    {
+      "Id": "source-group:66726f6e742d686169722f68616972",
+      "Name": "hair"
+    },
+    {
+      "Id": "source-group:65796573",
+      "Name": "eyes"
+    },
+    {
+      "Id": "source-group:657965732f726967687420657965",
+      "Name": "right eye"
+    },
+    {
+      "Id": "source-group:657965732f6c65667420657965",
+      "Name": "left eye"
+    },
+    {
+      "Id": "source-group:76657374",
+      "Name": "vest"
+    },
+    {
+      "Id": "source-group:68656164",
+      "Name": "head"
+    },
+    {
+      "Id": "source-group:686561642f65796562726f7773",
+      "Name": "eyebrows"
+    },
+    {
+      "Id": "source-group:686561642f6d6f757468",
+      "Name": "mouth"
+    },
+    {
+      "Id": "source-group:686561642f6661636520736b696e",
+      "Name": "face skin"
+    },
+    {
+      "Id": "source-group:686561642f65617273",
+      "Name": "ears"
+    },
+    {
+      "Id": "source-group:61726d73",
+      "Name": "arms"
+    },
+    {
+      "Id": "source-group:626f74746f6d",
+      "Name": "bottom"
+    },
+    {
+      "Id": "source-group:6c656773",
+      "Name": "legs"
+    },
+    {
+      "Id": "source-group:6c6567732f7269676874206c6567",
+      "Name": "right leg"
+    },
+    {
+      "Id": "source-group:6c6567732f7269676874206c65672f6c65672b7461746f6f",
+      "Name": "leg+tatoo"
+    },
+    {
+      "Id": "source-group:6261636b206f6620636f6174",
+      "Name": "back of coat"
+    },
+    {
+      "Id": "source-group:6261636b2068616972",
+      "Name": "back hair"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a506172744578747261",
+      "Name": "附加物"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a50617274426f6479",
+      "Name": "身体"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a5061727448656164",
+      "Name": "头部"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a5061727446616365",
+      "Name": "面部"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a506172744861697246726f6e74",
+      "Name": "前发"
+    },
+    {
+      "Id": "m1_shared_part_PartHeadAccessories_74b056515c",
+      "Name": "头部附件"
+    },
+    {
+      "Id": "modifier:m1:7368617265642f706172743a50617274486169724261636b",
+      "Name": "后发"
+    }
+  ],
+  "CombinedParameters": [
+    [
+      "ParamEyeBallX",
+      "ParamEyeBallY"
+    ],
+    [
+      "ParamAngleX",
+      "ParamAngleY"
+    ],
+    [
+      "ParamBodyAngleX",
+      "ParamBodyAngleY"
+    ],
+    [
+      "ParamEyeBallLX",
+      "ParamEyeBallLY"
+    ],
+    [
+      "ParamEyeBallRX",
+      "ParamEyeBallRY"
+    ]
+  ],
+  "Drawables": [
+    {
+      "Id": "ArtMeshLayer",
+      "Name": "sparkles"
+    },
+    {
+      "Id": "ArtMeshEyewear",
+      "Name": "glasses glow"
+    },
+    {
+      "Id": "ArtMeshEyewear2",
+      "Name": "glasses"
+    },
+    {
+      "Id": "ArtMeshLayer2",
+      "Name": "hologram loading glow"
+    },
+    {
+      "Id": "ArtMeshLayer3",
+      "Name": "hologram loading"
+    },
+    {
+      "Id": "ArtMeshLayer4",
+      "Name": "hologram id glow"
+    },
+    {
+      "Id": "ArtMeshLayer5",
+      "Name": "hologram id"
+    },
+    {
+      "Id": "ArtMeshLayer6",
+      "Name": "coat strap"
+    },
+    {
+      "Id": "ArtMeshLayer7",
+      "Name": "coat zipper"
+    },
+    {
+      "Id": "ArtMeshLayer8",
+      "Name": "coat"
+    },
+    {
+      "Id": "ArtMeshLayerL",
+      "Name": "coat sleeve strap-l"
+    },
+    {
+      "Id": "ArtMeshLayerL2",
+      "Name": "coat sleeve-l"
+    },
+    {
+      "Id": "ArtMeshLayerR",
+      "Name": "coat sleeve-r"
+    },
+    {
+      "Id": "ArtMeshLayerL3",
+      "Name": "gloom eyelash tip 3-l"
+    },
+    {
+      "Id": "ArtMeshEyelashL",
+      "Name": "eyelash tip 3-l"
+    },
+    {
+      "Id": "ArtMeshLayerL4",
+      "Name": "gloom eyelash tip 2-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshEyelashL2",
+      "Name": "eyelash tip 2-l"
+    },
+    {
+      "Id": "ArtMeshLayerL5",
+      "Name": "gloom eyelash tip 1-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair2",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshEyelashL3",
+      "Name": "eyelash tip 1-l"
+    },
+    {
+      "Id": "ArtMeshLayerL6",
+      "Name": "gloom eyelash-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair3",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshFrontHair4",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshEyelashL4",
+      "Name": "eyelash-l"
+    },
+    {
+      "Id": "ArtMeshLayerL7",
+      "Name": "gloom eyelash wing-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair5",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshEyelashL5",
+      "Name": "eyelash wing-l"
+    },
+    {
+      "Id": "ArtMeshIridesR",
+      "Name": "eye highlight-r"
+    },
+    {
+      "Id": "ArtMeshLayerR2",
+      "Name": "gloom eyelash tip 3-r"
+    },
+    {
+      "Id": "ArtMeshEyelashR",
+      "Name": "eyelash tip 3-r"
+    },
+    {
+      "Id": "ArtMeshLayerR3",
+      "Name": "gloom eyelash tip 2-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair6",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshEyelashR2",
+      "Name": "eyelash tip 2-r"
+    },
+    {
+      "Id": "ArtMeshLayerR4",
+      "Name": "gloom eyelash tip 1-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair7",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshEyelashR3",
+      "Name": "eyelash tip 1-r"
+    },
+    {
+      "Id": "ArtMeshLayerR5",
+      "Name": "gloom eyelash-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair8",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshFrontHair9",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshEyelashR4",
+      "Name": "eyelash-r"
+    },
+    {
+      "Id": "ArtMeshLayerR6",
+      "Name": "gloom eyelash wing-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair10",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshEyelashR5",
+      "Name": "eyelash wing-r"
+    },
+    {
+      "Id": "ArtMeshLayer9",
+      "Name": "hairpin"
+    },
+    {
+      "Id": "ArtMeshFrontHair11",
+      "Name": "front hair 13"
+    },
+    {
+      "Id": "ArtMeshFrontHair12",
+      "Name": "front hair 12"
+    },
+    {
+      "Id": "ArtMeshFrontHair13",
+      "Name": "front hair 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair14",
+      "Name": "front hair 10"
+    },
+    {
+      "Id": "ArtMeshFrontHair15",
+      "Name": "front hair 9"
+    },
+    {
+      "Id": "ArtMeshFrontHair16",
+      "Name": "front hair 8"
+    },
+    {
+      "Id": "ArtMeshFrontHair17",
+      "Name": "front hair 7"
+    },
+    {
+      "Id": "ArtMeshFrontHair18",
+      "Name": "front hair 6"
+    },
+    {
+      "Id": "ArtMeshFrontHair19",
+      "Name": "front hair 5"
+    },
+    {
+      "Id": "ArtMeshFrontHair20",
+      "Name": "front hair 4"
+    },
+    {
+      "Id": "ArtMeshFrontHair21",
+      "Name": "front hair 3"
+    },
+    {
+      "Id": "ArtMeshFrontHair22",
+      "Name": "front hair 2"
+    },
+    {
+      "Id": "ArtMeshFrontHair23",
+      "Name": "front hair 1"
+    },
+    {
+      "Id": "ArtMeshLayer10",
+      "Name": "gloom"
+    },
+    {
+      "Id": "ArtMeshLayerL8",
+      "Name": "tears-l"
+    },
+    {
+      "Id": "ArtMeshLayerR7",
+      "Name": "tears-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair24",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair25",
+      "Name": "front hair shadow 10"
+    },
+    {
+      "Id": "ArtMeshFrontHair26",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshFrontHair27",
+      "Name": "front hair shadow 6"
+    },
+    {
+      "Id": "ArtMeshFrontHair28",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshLayerL9",
+      "Name": "lower lash-l"
+    },
+    {
+      "Id": "ArtMeshIridesL",
+      "Name": "iris star-l"
+    },
+    {
+      "Id": "ArtMeshIridesL2",
+      "Name": "iris-l"
+    },
+    {
+      "Id": "ArtMeshEyewhiteL",
+      "Name": "eyewhite-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair29",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair30",
+      "Name": "front hair shadow 10"
+    },
+    {
+      "Id": "ArtMeshFrontHair31",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshFrontHair32",
+      "Name": "front hair shadow 6"
+    },
+    {
+      "Id": "ArtMeshFrontHair33",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshLayerL10",
+      "Name": "eyelid-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair34",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair35",
+      "Name": "front hair shadow 8"
+    },
+    {
+      "Id": "ArtMeshFrontHair36",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshFrontHair37",
+      "Name": "front hair shadow 13"
+    },
+    {
+      "Id": "ArtMeshFrontHair38",
+      "Name": "front hair shadow 2"
+    },
+    {
+      "Id": "ArtMeshFrontHair39",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshLayerR8",
+      "Name": "lower lash-r"
+    },
+    {
+      "Id": "ArtMeshIridesR2",
+      "Name": "iris star-r"
+    },
+    {
+      "Id": "ArtMeshIridesR3",
+      "Name": "iris-r"
+    },
+    {
+      "Id": "ArtMeshEyewhiteR",
+      "Name": "eyewhite-r"
+    },
+    {
+      "Id": "ArtMeshFrontHair40",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair41",
+      "Name": "front hair shadow 8"
+    },
+    {
+      "Id": "ArtMeshFrontHair42",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshFrontHair43",
+      "Name": "front hair shadow 13"
+    },
+    {
+      "Id": "ArtMeshFrontHair44",
+      "Name": "front hair shadow 2"
+    },
+    {
+      "Id": "ArtMeshFrontHair45",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshLayerR9",
+      "Name": "eyelid-r"
+    },
+    {
+      "Id": "ArtMeshLayer11",
+      "Name": "vest zipper"
+    },
+    {
+      "Id": "ArtMeshLayer12",
+      "Name": "vest"
+    },
+    {
+      "Id": "ArtMeshFrontHair46",
+      "Name": "front hair shadow 10"
+    },
+    {
+      "Id": "ArtMeshFrontHair47",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshEyebrowL",
+      "Name": "eyebrow-l"
+    },
+    {
+      "Id": "ArtMeshFrontHair48",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair49",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshEyebrowR",
+      "Name": "eyebrow-r"
+    },
+    {
+      "Id": "ArtMeshMouth",
+      "Name": "upper lip cat"
+    },
+    {
+      "Id": "ArtMeshMouth2",
+      "Name": "upper lip"
+    },
+    {
+      "Id": "ArtMeshMouth3",
+      "Name": "lower lip shade"
+    },
+    {
+      "Id": "ArtMeshMouth4",
+      "Name": "lower lip"
+    },
+    {
+      "Id": "ArtMeshToothT",
+      "Name": "upper teeth"
+    },
+    {
+      "Id": "ArtMeshTongue",
+      "Name": "tongue"
+    },
+    {
+      "Id": "ArtMeshMouthOpen",
+      "Name": "mouth open"
+    },
+    {
+      "Id": "ArtMeshNose",
+      "Name": "nose"
+    },
+    {
+      "Id": "ArtMeshFaceDetail",
+      "Name": "blush shy"
+    },
+    {
+      "Id": "ArtMeshFaceDetail2",
+      "Name": "blush"
+    },
+    {
+      "Id": "ArtMeshFrontHair50",
+      "Name": "front hair shadow 11"
+    },
+    {
+      "Id": "ArtMeshFrontHair51",
+      "Name": "front hair shadow 10"
+    },
+    {
+      "Id": "ArtMeshFrontHair52",
+      "Name": "front hair shadow 8"
+    },
+    {
+      "Id": "ArtMeshFrontHair53",
+      "Name": "front hair shadow 7"
+    },
+    {
+      "Id": "ArtMeshFrontHair54",
+      "Name": "front hair shadow 6"
+    },
+    {
+      "Id": "ArtMeshFrontHair55",
+      "Name": "front hair shadow 3"
+    },
+    {
+      "Id": "ArtMeshFrontHair56",
+      "Name": "front hair shadow 13"
+    },
+    {
+      "Id": "ArtMeshFrontHair57",
+      "Name": "front hair shadow 2"
+    },
+    {
+      "Id": "ArtMeshFrontHair58",
+      "Name": "front hair shadow 1"
+    },
+    {
+      "Id": "ArtMeshFace",
+      "Name": "face"
+    },
+    {
+      "Id": "ArtMeshEarsL",
+      "Name": "ear-l"
+    },
+    {
+      "Id": "ArtMeshEarsR",
+      "Name": "ear-r"
+    },
+    {
+      "Id": "ArtMeshBackHair",
+      "Name": "back hair head"
+    },
+    {
+      "Id": "ArtMeshNeck",
+      "Name": "neck"
+    },
+    {
+      "Id": "ArtMeshLayer13",
+      "Name": "clavicle"
+    },
+    {
+      "Id": "ArtMeshHandwearL",
+      "Name": "arm-l"
+    },
+    {
+      "Id": "ArtMeshHandwearR",
+      "Name": "arm-r"
+    },
+    {
+      "Id": "ArtMeshLayer14",
+      "Name": "belt"
+    },
+    {
+      "Id": "ArtMeshBottomwear",
+      "Name": "skirt"
+    },
+    {
+      "Id": "ArtMeshBottomwear2",
+      "Name": "pants"
+    },
+    {
+      "Id": "ArtMeshLegwearL",
+      "Name": "leg belt-l"
+    },
+    {
+      "Id": "ArtMeshLayer15",
+      "Name": "abdomen"
+    },
+    {
+      "Id": "ArtMeshLegwearL2",
+      "Name": "leg bandage-l"
+    },
+    {
+      "Id": "ArtMeshLegwearL3",
+      "Name": "leg tattoo-l"
+    },
+    {
+      "Id": "ArtMeshLegwearL4",
+      "Name": "leg-l"
+    },
+    {
+      "Id": "ArtMeshLegwearR",
+      "Name": "leg-r"
+    },
+    {
+      "Id": "ArtMeshLayerL11",
+      "Name": "coat back bit-l"
+    },
+    {
+      "Id": "ArtMeshLayerR10",
+      "Name": "coat back bit-r"
+    },
+    {
+      "Id": "ArtMeshLayer16",
+      "Name": "coat back"
+    },
+    {
+      "Id": "ArtMeshLayerL12",
+      "Name": "coat back strip-l"
+    },
+    {
+      "Id": "ArtMeshLayerR11",
+      "Name": "coat back strip-r"
+    },
+    {
+      "Id": "ArtMeshBackHair2",
+      "Name": "back hair strand 2"
+    },
+    {
+      "Id": "ArtMeshBackHair3",
+      "Name": "back hair strand 1"
+    },
+    {
+      "Id": "ArtMeshBackHair4",
+      "Name": "back hair ponytail"
+    }
+  ]
+}
